@@ -1,6 +1,6 @@
 import { Navigate, Outlet } from 'react-router-dom';
-import Loader from './skeletons/loader';
 import useAuthData from '@/hooks/useAuthData';
+import Loader from './skeletons/loader';
 
 function RequireAuth({ allowedRole }: { allowedRole: string[] }) {
   const { role, token, loading } = useAuthData();
